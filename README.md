@@ -15,8 +15,6 @@ Observe how packets are sent across the Internet using IP addresses.
 - Source host: **PC0**
 - Destination: web server at `172.33.100.50`
 
-![Topology](screenshots/01-topology.png)
-
 ---
 
 ## Step-by-step guide
@@ -31,7 +29,6 @@ Observe how packets are sent across the Internet using IP addresses.
 3. Check that `Reply from 172.33.100.50` appears.
 4. Close only the Command Prompt window (the **x**). Leave the PC0 window open.
 
-![Ping result](screenshots/02-ping.png)
 
 ### Part 2: Connect to the web server with the web client
 
@@ -39,7 +36,6 @@ Observe how packets are sent across the Internet using IP addresses.
 2. Enter `172.33.100.50` in the URL box and click **Go**.
 3. The web client connects to the server by IP address and opens the page.
 
-![Web page loaded](screenshots/03-web-page.png)
 
 ---
 
@@ -67,17 +63,6 @@ Observe how packets are sent across the Internet using IP addresses.
 - TTL decreases by 1 at each router
 - A web page can be requested directly by IP address over HTTP, without DNS, when the address is already known
 
-## Files
-
-```
-.
-├── README.md
-├── connect-to-web-server.pka    # Packet Tracer activity file
-└── screenshots/
-    ├── 01-topology.png
-    ├── 02-ping.png
-    └── 03-web-page.png
-```
 
 ## Source
 
